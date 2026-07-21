@@ -1,0 +1,28 @@
+# Dependency lock for tapeout delivery -- AUTO-GENERATED.
+# 'revision' is the exact commit SHA that produced the delivered GDS.
+# Regenerate with tech/py/deps2tapeout.py (make deliver).
+
+#- Temperature sensor Group 4
+lelo_gr04_sky130a:
+  remote: git@github.com:analogicus/lelo_gr04_sky130a.git
+  revision: 588acde165a07ddf6747a18f4f939d1429bec019
+
+#- Carsten's PDK. Borders, symbols, loop stability
+cpdk:
+  remote: git@github.com:wulffern/cpdk.git
+  revision: 3e13caebb3f793640ad37fb4a0366e492ecc3ed2
+
+#- Technology library
+tech_sky130A:
+  remote: git@github.com:wulffern/tech_sky130A.git
+  revision: a83e8ea51f159c4e2cee91791fe3748ea0e39efd
+
+#- Analog transistor library
+jnw_atr_sky130a:
+  remote: git@github.com:analogicus/jnw_atr_sky130A.git
+  revision: 35fbb50fbd095e2618e7dbcf616662c46bdfdd36
+
+#- Standard cells
+jnw_tr_sky130a:
+  remote: git@github.com:analogicus/jnw_tr_sky130A.git
+  revision: 4e76dc75ea9ad1617c20e1f4229c333765911082

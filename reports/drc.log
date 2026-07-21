@@ -1,0 +1,212 @@
+
+Magic 8.3 revision 541 - Compiled on Fri Aug 15 10:24:53 CEST 2025.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+(Magic) SigWatchFile2: Invalid argument
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+/opt/pdk/share/pdk/sky130A/libs.tech/magic/sky130A.tech: line 6356: section plot:
+	Unrecognized layer (type) name "reram"
+/opt/pdk/share/pdk/sky130A/libs.tech/magic/sky130A.tech: line 6357: section plot:
+	Unrecognized layer (type) name "reram"
+/opt/pdk/share/pdk/sky130A/libs.tech/magic/sky130A.tech: line 6359: section plot:
+	Unrecognized layer (type) name "reram"
+/opt/pdk/share/pdk/sky130A/libs.tech/magic/sky130A.tech: line 6370: section plot:
+	Unrecognized layer (type) name "reram"
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Load AICEX tech setup...
+Loading "drc/tt_um_lelo_gr04_analogicus_drc.tcl" from command line.
+File <../design/LELO_GR04_SKY130A/tt_um_lelo_gr04_analogicus.mag> is already locked by pid 27137.  Opening read-only.
+Cell tt_um_lelo_gr04_analogicus read from path ../design/LELO_GR04_SKY130A
+Usage: logcommands [start|stop|update|suspend|resume [filename]]
+Coordinate value cannot be parsed:  assuming 0
+File <sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ.mag> is already locked by pid 27137.  Opening read-only.
+Warning:  Parent cell lists instance of "sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ" at bad file path ../design/LELO_GR04_SKY130A/sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ.mag.
+The cell exists in the search paths at sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ.mag.
+The discovered version will be used.
+Cell sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ read from current working directory
+File <../design/LELO_GR04_SKY130A/osc_measure.mag> is already locked by pid 27137.  Opening read-only.
+Cell osc_measure read from path ../design/LELO_GR04_SKY130A
+Cell sky130_fd_sc_hd__tapvpwrvgnd_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__decap_3 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__buf_2 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__buf_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__dlymetal6s2s_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__clkbuf_2 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__dlygate4sd3_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__fill_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__fill_2 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__decap_4 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__decap_6 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_ef_sc_hd__decap_12 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__decap_8 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__clkbuf_4 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__clkbuf_16 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__dfrtp_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__dfrtp_2 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__dfrtp_4 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__dfstp_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__o21a_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__nor2_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__and2b_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__a41o_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__a31o_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__a21oi_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__and4_2 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__and3_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__nor3_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__and2_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__mux2_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__a21o_1 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Cell sky130_fd_sc_hd__inv_2 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/mag
+File <../design/LELO_GR04_SKY130A/LELO_GR04.mag> is already locked by pid 27137.  Opening read-only.
+Cell LELO_GR04 read from path ../design/LELO_GR04_SKY130A
+File <../design/LELO_GR04_SKY130A/LELO_GR04_OSC_v2.mag> is already locked by pid 27137.  Opening read-only.
+Cell LELO_GR04_OSC_v2 read from path ../design/LELO_GR04_SKY130A
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/LELO_GR04_INV.mag> is already locked by pid 27137.  Opening read-only.
+Cell LELO_GR04_INV read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A
+Scaled magic input cell LELO_GR04_INV geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_2C1F2.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_2C1F2 read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_2C1F2 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_2C5F0.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_2C5F0 read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_2C5F0 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/LELO_GR04_COMP.mag> is already locked by pid 27137.  Opening read-only.
+Cell LELO_GR04_COMP read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_2C5F0.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_2C5F0 read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_2C5F0 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_2C1F2.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_2C1F2 read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_2C1F2 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_4C5F0.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_4C5F0 read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_4C5F0 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_2CTAPTOP.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_2CTAPTOP read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_2CTAPTOP geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_2CTAPBOT.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_2CTAPBOT read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_2CTAPBOT geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_4CTAPTOP.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_4CTAPTOP read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_4CTAPTOP geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_4CTAPBOT.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_4CTAPBOT read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_4CTAPBOT geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_2CTAPTOP.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_2CTAPTOP read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_2CTAPTOP geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_2CTAPBOT.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_2CTAPBOT read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_2CTAPBOT geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A/JNWTR_CAPX1.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_CAPX1 read from path ../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_CAPX1 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_12C1F2.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_12C1F2 read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_12C1F2 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A/JNWTR_CAPX4.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_CAPX4 read from path ../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_CAPX4 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_12CTAPTOP.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_12CTAPTOP read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_12CTAPTOP geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_NCH_12CTAPBOT.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_NCH_12CTAPBOT read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_NCH_12CTAPBOT geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/LELO_GR04_BG.mag> is already locked by pid 27137.  Opening read-only.
+Cell LELO_GR04_BG read from path ../design/LELO_GR04_SKY130A
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_4C5F0.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_4C5F0 read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_4C5F0 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/LELO_GR04_BG_OTA_PMOS.mag> is already locked by pid 27137.  Opening read-only.
+Cell LELO_GR04_BG_OTA_PMOS read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A
+Cells JNWATR_NCH_2CTAPBOT in ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A and ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/JNW_ATR_SKY130A have matching git repository commits and can be considered equivalent.
+Cells JNWATR_NCH_2CTAPTOP in ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A and ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/JNW_ATR_SKY130A have matching git repository commits and can be considered equivalent.
+Cells JNWTR_RPPO4.mag in ../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A and ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/JNW_TR_SKY130A have matching git repository commits and can be considered equivalent.
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_12C5F0.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_12C5F0 read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_12C5F0 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A/JNWTR_RPPO4.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_RPPO4 read from path ../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_RPPO4 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A/JNWTR_RES4.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_RES4 read from path ../design/LELO_GR04_SKY130A/../JNW_TR_SKY130A
+Scaled magic input cell JNWTR_RES4 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_8C5F0.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_8C5F0 read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_8C5F0 geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_12CTAPTOP.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_12CTAPTOP read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_12CTAPTOP geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_12CTAPBOT.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_12CTAPBOT read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_12CTAPBOT geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_8CTAPTOP.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_8CTAPTOP read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_8CTAPTOP geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_8CTAPBOT.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_8CTAPBOT read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_8CTAPBOT geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/LELO_GR04_BG_OUTPUT.mag> is already locked by pid 27137.  Opening read-only.
+Cell LELO_GR04_BG_OUTPUT read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_4CTAPTOP.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_4CTAPTOP read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_4CTAPTOP geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A/JNWATR_PCH_4CTAPBOT.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWATR_PCH_4CTAPBOT read from path ../design/LELO_GR04_SKY130A/../JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_4CTAPBOT geometry by factor of 2
+File <../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A/LELO_GR04_BG_BJT.mag> is already locked by pid 27137.  Opening read-only.
+Cell LELO_GR04_BG_BJT read from path ../design/LELO_GR04_SKY130A/../LELO_GR04_SKY130A
+Cell sky130_fd_pr__rf_pnp_05v5_W3p40L3p40 read from path /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_pr/mag
+File <../design/JNW_ATR_SKY130A/JNWATR_PCH_12C1F2.mag> is already locked by pid 27137.  Opening read-only.
+Warning:  Parent cell lists instance of "JNWATR_PCH_12C1F2" at bad file path ../design/LELO_GR04_SKY130A/JNW_ATR_SKY130A/JNWATR_PCH_12C1F2.mag.
+The cell exists in the search paths at ../design/JNW_ATR_SKY130A/JNWATR_PCH_12C1F2.mag.
+The discovered version will be used.
+Cell JNWATR_PCH_12C1F2 read from path ../design/JNW_ATR_SKY130A
+Scaled magic input cell JNWATR_PCH_12C1F2 geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_TIEH_CV.mag> is already locked by pid 27137.  Opening read-only.
+Warning:  Parent cell lists instance of "JNWTR_TIEH_CV" at bad file path ../design/LELO_GR04_SKY130A/JNW_TR_SKY130A/JNWTR_TIEH_CV.mag.
+The cell exists in the search paths at ../design/JNW_TR_SKY130A/JNWTR_TIEH_CV.mag.
+The discovered version will be used.
+Cell JNWTR_TIEH_CV read from path ../design/JNW_TR_SKY130A
+Scaled magic input cell JNWTR_TIEH_CV geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_cut_M1M4_2x1.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_cut_M1M4_2x1 read from path ../design/JNW_TR_SKY130A
+Scaled magic input cell JNWTR_cut_M1M4_2x1 geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_PCHDL.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_PCHDL read from path ../design/JNW_TR_SKY130A
+Scaled magic input cell JNWTR_PCHDL geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_NCHDL.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_NCHDL read from path ../design/JNW_TR_SKY130A
+Scaled magic input cell JNWTR_NCHDL geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.mag> is already locked by pid 27137.  Opening read-only.
+Warning:  Parent cell lists instance of "JNWTR_TAPCELLB_CV" at bad file path ../design/LELO_GR04_SKY130A/JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.mag.
+The cell exists in the search paths at ../design/JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.mag.
+The discovered version will be used.
+Cell JNWTR_TAPCELLB_CV read from path ../design/JNW_TR_SKY130A
+Scaled magic input cell JNWTR_TAPCELLB_CV geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_ORX1_CV.mag> is already locked by pid 27137.  Opening read-only.
+Warning:  Parent cell lists instance of "JNWTR_ORX1_CV" at bad file path ../design/LELO_GR04_SKY130A/JNW_TR_SKY130A/JNWTR_ORX1_CV.mag.
+The cell exists in the search paths at ../design/JNW_TR_SKY130A/JNWTR_ORX1_CV.mag.
+The discovered version will be used.
+Cell JNWTR_ORX1_CV read from path ../design/JNW_TR_SKY130A
+Scaled magic input cell JNWTR_ORX1_CV geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_IVX1_CV.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_IVX1_CV read from path ../design/JNW_TR_SKY130A
+Scaled magic input cell JNWTR_IVX1_CV geometry by factor of 2
+File <../design/JNW_TR_SKY130A/JNWTR_NRX1_CV.mag> is already locked by pid 27137.  Opening read-only.
+Cell JNWTR_NRX1_CV read from path ../design/JNW_TR_SKY130A
+Scaled magic input cell JNWTR_NRX1_CV geometry by factor of 2
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+No errors found.
+Total DRC errors found: 0
