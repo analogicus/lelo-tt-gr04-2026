@@ -1,3 +1,7 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
 MACRO tt_um_lelo_gr04_analogicus
   CLASS BLOCK ;
   FOREIGN tt_um_lelo_gr04_analogicus ;
@@ -371,10 +375,7 @@ MACRO tt_um_lelo_gr04_analogicus
     USE POWER ;
     PORT
       LAYER met4 ;
-        RECT 0.000 57.185 2.000 111.520 ;
-        RECT 161.000 67.665 161.005 69.675 ;
-        RECT -0.005 55.175 2.000 57.185 ;
-        RECT 0.000 0.000 2.000 55.175 ;
+        RECT 0.000 0.000 2.000 111.520 ;
     END
   END VDPWR
   PIN VGND
