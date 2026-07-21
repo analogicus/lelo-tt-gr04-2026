@@ -5,7 +5,7 @@
 
 `default_nettype none
 
-module tt_um_lelo_gr01_analogicus (
+module tt_um_lelo_gr04_analogicus (
     input  wire       VGND,
     input  wire       VDPWR,    // 1.8v power supply
 //    input  wire       VAPWR,    // 3.3v power supply
