@@ -2,6 +2,7 @@
 Magic 8.3 revision 541 - Compiled on Fri Aug 15 10:24:53 CEST 2025.
 Starting magic under Tcl interpreter
 Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=2560]
 Using NULL graphics device.
 (Magic) SigWatchFile2: Invalid argument
 Processing system .magicrc file
@@ -21,6 +22,7 @@ The following types are not handled by extraction and will be treated as non-ele
 Scaled tech values by 2 / 1 to match internal grid scaling
 Loading sky130A Device Generator Menu ...
 Load AICEX tech setup...
+DRC style is now "drc(full)"
 Loading "ant/tt_um_lelo_gr04_analogicus_ant.tcl" from command line.
 Cell tt_um_lelo_gr04_analogicus read from path ../design/LELO_GR04_SKY130A
 Warning:  Parent cell lists instance of "sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ" at bad file path ../design/LELO_GR04_SKY130A/sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ.mag.
@@ -157,6 +159,16 @@ Cell JNWTR_IVX1_CV read from path ../design/JNW_TR_SKY130A
 Scaled magic input cell JNWTR_IVX1_CV geometry by factor of 2
 Cell JNWTR_NRX1_CV read from path ../design/JNW_TR_SKY130A
 Scaled magic input cell JNWTR_NRX1_CV geometry by factor of 2
+Processing timestamp mismatches.
+Timestamp mismatches found in these cells: JNWTR_CAPX1, JNWTR_CAPX4, JNWTR_RPPO4, JNWTR_RES4, JNWTR_TIEH_CV, JNWTR_TAPCELLB_CV, JNWTR_ORX1_CV, JNWTR_IVX1_CV, JNWTR_NCHDL, JNWTR_PCHDL, JNWTR_cut_M1M4_2x1, JNWTR_NRX1_CV.
+Extracting JNWTR_NCHDL into ant/ext/JNWTR_NCHDL.ext:
+Extracting JNWTR_PCHDL into ant/ext/JNWTR_PCHDL.ext:
+Extracting JNWTR_cut_M1M4_2x1 into ant/ext/JNWTR_cut_M1M4_2x1.ext:
+Extracting JNWTR_TIEH_CV into ant/ext/JNWTR_TIEH_CV.ext:
+Extracting JNWTR_TAPCELLB_CV into ant/ext/JNWTR_TAPCELLB_CV.ext:
+Extracting JNWTR_IVX1_CV into ant/ext/JNWTR_IVX1_CV.ext:
+Extracting JNWTR_NRX1_CV into ant/ext/JNWTR_NRX1_CV.ext:
+Extracting JNWTR_ORX1_CV into ant/ext/JNWTR_ORX1_CV.ext:
 Extracting sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ into ant/ext/sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ.ext:
 sky130_fd_pr__diode_pw2nd_05v5_QK8PWZ: 1 warning
 Extracting sky130_fd_sc_hd__tapvpwrvgnd_1 into ant/ext/sky130_fd_sc_hd__tapvpwrvgnd_1.ext:
@@ -197,6 +209,8 @@ Extracting sky130_fd_sc_hd__mux2_1 into ant/ext/sky130_fd_sc_hd__mux2_1.ext:
 Extracting sky130_fd_sc_hd__a21o_1 into ant/ext/sky130_fd_sc_hd__a21o_1.ext:
 Extracting sky130_fd_sc_hd__inv_2 into ant/ext/sky130_fd_sc_hd__inv_2.ext:
 Extracting osc_measure into ant/ext/osc_measure.ext:
+Extracting JNWTR_CAPX1 into ant/ext/JNWTR_CAPX1.ext:
+Extracting JNWTR_CAPX4 into ant/ext/JNWTR_CAPX4.ext:
 Extracting JNWATR_PCH_2C1F2 into ant/ext/JNWATR_PCH_2C1F2.ext:
 Extracting JNWATR_NCH_2C5F0 into ant/ext/JNWATR_NCH_2C5F0.ext:
 Extracting LELO_GR04_INV into ant/ext/LELO_GR04_INV.ext:
@@ -210,16 +224,14 @@ Extracting JNWATR_NCH_4CTAPBOT into ant/ext/JNWATR_NCH_4CTAPBOT.ext:
 Extracting JNWATR_NCH_2CTAPTOP into ant/ext/JNWATR_NCH_2CTAPTOP.ext:
 Extracting JNWATR_NCH_2CTAPBOT into ant/ext/JNWATR_NCH_2CTAPBOT.ext:
 Extracting LELO_GR04_COMP into ant/ext/LELO_GR04_COMP.ext:
-Extracting JNWTR_CAPX1 into ant/ext/JNWTR_CAPX1.ext:
 Extracting JNWATR_NCH_12C1F2 into ant/ext/JNWATR_NCH_12C1F2.ext:
-Extracting JNWTR_CAPX4 into ant/ext/JNWTR_CAPX4.ext:
 Extracting JNWATR_NCH_12CTAPTOP into ant/ext/JNWATR_NCH_12CTAPTOP.ext:
 Extracting JNWATR_NCH_12CTAPBOT into ant/ext/JNWATR_NCH_12CTAPBOT.ext:
 Extracting LELO_GR04_OSC_v2 into ant/ext/LELO_GR04_OSC_v2.ext:
-Extracting JNWATR_PCH_4C5F0 into ant/ext/JNWATR_PCH_4C5F0.ext:
-Extracting JNWATR_PCH_12C5F0 into ant/ext/JNWATR_PCH_12C5F0.ext:
 Extracting JNWTR_RES4 into ant/ext/JNWTR_RES4.ext:
 Extracting JNWTR_RPPO4 into ant/ext/JNWTR_RPPO4.ext:
+Extracting JNWATR_PCH_4C5F0 into ant/ext/JNWATR_PCH_4C5F0.ext:
+Extracting JNWATR_PCH_12C5F0 into ant/ext/JNWATR_PCH_12C5F0.ext:
 Extracting JNWATR_PCH_8C5F0 into ant/ext/JNWATR_PCH_8C5F0.ext:
 Extracting JNWATR_PCH_12CTAPTOP into ant/ext/JNWATR_PCH_12CTAPTOP.ext:
 Extracting JNWATR_PCH_12CTAPBOT into ant/ext/JNWATR_PCH_12CTAPBOT.ext:
@@ -234,14 +246,6 @@ Extracting LELO_GR04_BG_BJT into ant/ext/LELO_GR04_BG_BJT.ext:
 Extracting JNWATR_PCH_12C1F2 into ant/ext/JNWATR_PCH_12C1F2.ext:
 Extracting LELO_GR04_BG into ant/ext/LELO_GR04_BG.ext:
 Extracting LELO_GR04 into ant/ext/LELO_GR04.ext:
-Extracting JNWTR_cut_M1M4_2x1 into ant/ext/JNWTR_cut_M1M4_2x1.ext:
-Extracting JNWTR_PCHDL into ant/ext/JNWTR_PCHDL.ext:
-Extracting JNWTR_NCHDL into ant/ext/JNWTR_NCHDL.ext:
-Extracting JNWTR_TIEH_CV into ant/ext/JNWTR_TIEH_CV.ext:
-Extracting JNWTR_TAPCELLB_CV into ant/ext/JNWTR_TAPCELLB_CV.ext:
-Extracting JNWTR_IVX1_CV into ant/ext/JNWTR_IVX1_CV.ext:
-Extracting JNWTR_NRX1_CV into ant/ext/JNWTR_NRX1_CV.ext:
-Extracting JNWTR_ORX1_CV into ant/ext/JNWTR_ORX1_CV.ext:
 Extracting tt_um_lelo_gr04_analogicus into ant/ext/tt_um_lelo_gr04_analogicus.ext:
 Total of 11 warnings.
 Reading extract file.

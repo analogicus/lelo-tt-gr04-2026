@@ -215,6 +215,25 @@ a_160_n22#                                 |(no matching pin)
 Cell pin lists are equivalent.
 Device classes JNWATR_NCH_2C1F2 and JNWATR_NCH_2C1F2 are equivalent.
 
+Subcircuit summary:
+Circuit 1: JNWTR_RPPO4                     |Circuit 2: JNWTR_RPPO4                     
+-------------------------------------------|-------------------------------------------
+JNWTR_RES4 (1)                             |JNWTR_RES4 (1)                             
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: JNWTR_RPPO4                     |Circuit 2: JNWTR_RPPO4                     
+-------------------------------------------|-------------------------------------------
+N                                          |N                                          
+P                                          |P                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes JNWTR_RPPO4 and JNWTR_RPPO4 are equivalent.
+
 Class JNWATR_PCH_12C5F0 (0):  Merged 1 parallel devices.
 Subcircuit summary:
 Circuit 1: JNWATR_PCH_12C5F0               |Circuit 2: JNWATR_PCH_12C5F0               
@@ -237,25 +256,6 @@ B                                          |B
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes JNWATR_PCH_12C5F0 and JNWATR_PCH_12C5F0 are equivalent.
-
-Subcircuit summary:
-Circuit 1: JNWTR_RPPO4                     |Circuit 2: JNWTR_RPPO4                     
--------------------------------------------|-------------------------------------------
-JNWTR_RES4 (1)                             |JNWTR_RES4 (1)                             
-Number of devices: 1                       |Number of devices: 1                       
-Number of nets: 3                          |Number of nets: 3                          
----------------------------------------------------------------------------------------
-Netlists match uniquely.
-
-Subcircuit pins:
-Circuit 1: JNWTR_RPPO4                     |Circuit 2: JNWTR_RPPO4                     
--------------------------------------------|-------------------------------------------
-N                                          |N                                          
-P                                          |P                                          
-B                                          |B                                          
----------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
-Device classes JNWTR_RPPO4 and JNWTR_RPPO4 are equivalent.
 
 Cell JNWATR_PCH_2C1F2 (0) disconnected node: a_160_778#
 Cell JNWATR_PCH_2C1F2 (0) disconnected node: a_160_n22#
@@ -498,8 +498,8 @@ Circuit 1: LELO_GR04_BG_OTA_PMOS           |Circuit 2: LELO_GR04_BG_OTA_PMOS
 JNWATR_PCH_8C5F0 (8)                       |JNWATR_PCH_8C5F0 (8)                       
 JNWATR_NCH_2C5F0 (2)                       |JNWATR_NCH_2C5F0 (2)                       
 JNWATR_NCH_2C1F2 (1)                       |JNWATR_NCH_2C1F2 (1)                       
-JNWATR_PCH_12C5F0 (1)                      |JNWATR_PCH_12C5F0 (1)                      
 JNWTR_RPPO4 (1)                            |JNWTR_RPPO4 (1)                            
+JNWATR_PCH_12C5F0 (1)                      |JNWATR_PCH_12C5F0 (1)                      
 Number of devices: 13                      |Number of devices: 13                      
 Number of nets: 9                          |Number of nets: 9                          
 ---------------------------------------------------------------------------------------
@@ -1727,8 +1727,8 @@ Cell tt_um_lelo_gr04_analogicus (1) disconnected node: ena
 Subcircuit summary:
 Circuit 1: tt_um_lelo_gr04_analogicus      |Circuit 2: tt_um_lelo_gr04_analogicus      
 -------------------------------------------|-------------------------------------------
-JNWTR_TAPCELLB_CV (1)                      |JNWTR_TAPCELLB_CV (1)                      
 sky130_fd_pr__diode_pw2nd_05v5 (3)         |sky130_fd_pr__diode_pw2nd_05v5 (3)         
+JNWTR_TAPCELLB_CV (1)                      |JNWTR_TAPCELLB_CV (1)                      
 JNWTR_PCHDL (4)                            |JNWTR_PCHDL (4)                            
 JNWTR_NCHDL (4)                            |JNWTR_NCHDL (4)                            
 osc_measure (1)                            |osc_measure (1)                            
@@ -1764,10 +1764,10 @@ uio_out[0]                                 |uio_out[0]
 uo_out[0]                                  |uo_out[0]                                  
 rst_n                                      |rst_n                                      
 ui_in[0]                                   |ui_in[0]                                   
+VDPWR                                      |VDPWR                                      
 uo_out[1]                                  |uo_out[1]                                  
 ui_in[1]                                   |ui_in[1]                                   
 VGND                                       |VGND                                       
-VDPWR                                      |VDPWR                                      
 uo_out[7]                                  |uo_out[7]                                  
 uo_out[6]                                  |uo_out[6]                                  
 uo_out[5]                                  |uo_out[5]                                  

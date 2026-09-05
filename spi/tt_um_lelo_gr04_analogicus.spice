@@ -26,9 +26,9 @@ x1 VDPWR uo_out<0> PWRUP_INT VGND LELO_GR04
 x2 clk uo_out<0> uo_out<1> rst_n ui_in<0> VDPWR VGND uio_out<7> uio_out<6> uio_out<5> uio_out<4> uio_out<3> uio_out<2> uio_out<1>
 + uio_out<0> osc_measure
 x3 uo_out<1> ui_in<1> PWRUP_INT VDPWR VGND JNWTR_ORX1_CV
-XD1<2> VGND ui_in<0> sky130_fd_pr__diode_pw2nd_05v5 area=2.025e11 perim=1.8e6
-XD1<1> VGND ui_in<1> sky130_fd_pr__diode_pw2nd_05v5 area=2.025e11 perim=1.8e6
-XD1<0> VGND rst_n sky130_fd_pr__diode_pw2nd_05v5 area=2.025e11 perim=1.8e6
+XD1<2> VGND ui_in<0> sky130_fd_pr__diode_pw2nd_05v5 area=2.025e-13 perim=1.8e-06
+XD1<1> VGND ui_in<1> sky130_fd_pr__diode_pw2nd_05v5 area=2.025e-13 perim=1.8e-06
+XD1<0> VGND rst_n sky130_fd_pr__diode_pw2nd_05v5 area=2.025e-13 perim=1.8e-06
 .ends
 
 * expanding   symbol:  JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.sym # of pins=2

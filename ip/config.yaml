@@ -5,7 +5,7 @@
 #- Temperature sensor Group 4
 lelo_gr04_sky130a:
   remote: git@github.com:analogicus/lelo_gr04_sky130a.git
-  revision: e61347ab26277ef6015fc1e881e900a1a2e2e586
+  revision: f6f2121450b9126865ba2c955a37041f41f47cb3
 
 #- Carsten's PDK. Borders, symbols, loop stability
 cpdk:
@@ -15,7 +15,7 @@ cpdk:
 #- Technology library
 tech_sky130A:
   remote: git@github.com:wulffern/tech_sky130A.git
-  revision: a83e8ea51f159c4e2cee91791fe3748ea0e39efd
+  revision: 1acb8778b57c8c9d5335de142754de5946c3c6aa
 
 #- Analog transistor library
 jnw_atr_sky130a:
@@ -25,4 +25,4 @@ jnw_atr_sky130a:
 #- Standard cells
 jnw_tr_sky130a:
   remote: git@github.com:analogicus/jnw_tr_sky130A.git
-  revision: 4e76dc75ea9ad1617c20e1f4229c333765911082
+  revision: f1b7809ae86886694ff243b163c28d8783458a53
