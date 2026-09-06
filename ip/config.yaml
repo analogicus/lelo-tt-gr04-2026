@@ -5,7 +5,7 @@
 #- Temperature sensor Group 4
 lelo_gr04_sky130a:
   remote: git@github.com:analogicus/lelo_gr04_sky130a.git
-  revision: f6f2121450b9126865ba2c955a37041f41f47cb3
+  revision: 2a27dacd83017582ea84dd29821cb5e207635242
 
 #- Carsten's PDK. Borders, symbols, loop stability
 cpdk:
